@@ -1,0 +1,26 @@
+.con{
+    height: 630px;
+    width: 920px;
+    border: 2px solid #000;
+    display: flex;
+
+}
+.regform{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding-left: 40px;
+}
+.img{
+   height: 600px;
+    width: 600px;
+    opacity: 0.8;
+}
+.submit{
+    height: 30px;
+    width: 90px;
+    background-color: #90cfdfc5;
+    color: rgb(12, 12, 12);
+
+}
+.sign{
+ padding-left: 40px;
+}
